@@ -92,6 +92,18 @@ p{margin:0}
 .play{width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.15);display:grid;place-items:center;margin:0 auto}
 .play svg{width:30px;fill:#fff;margin-left:4px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.phone{width:min(300px,82vw)}}
+.hvis{position:relative;min-height:560px;display:grid;place-items:center}
+.me{position:absolute;inset:0 -6vw 0 0;overflow:hidden;-webkit-mask-image:radial-gradient(75% 80% at 60% 40%,#000 55%,transparent 100%);mask-image:radial-gradient(75% 80% at 60% 40%,#000 55%,transparent 100%)}
+.me img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:meIn 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes meIn{from{opacity:0;transform:scale(1.08)}}
+.me::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),transparent 40%),radial-gradient(60% 60% at 70% 30%,rgba(238,77,45,.25),transparent 70%);mix-blend-mode:normal}
+.mebadge{position:absolute;right:8%;top:10%;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);border:1px solid rgba(238,77,45,.6);border-radius:12px;padding:8px 12px;font-size:13px;color:var(--mute);animation:pop .6s 1.4s both,float 5s 2s ease-in-out infinite}
+.mebadge b{display:block;color:#fff;font-size:20px}
+.hvis .phone{position:absolute;left:-4%;bottom:-6%;width:min(210px,40%);border-width:7px;border-radius:30px}
+.hvis .phone .ui{padding:10px}.hvis .phone .ui .tt{font-size:11px}.hvis .phone .cap{font-size:11px}.hvis .phone .cap b{font-size:12px}.hvis .phone .shopbar{font-size:10px;padding:5px 7px}
+.hvis .rail{bottom:84px;right:6px;gap:10px;font-size:9px}.hvis .rail .av{width:32px;height:32px;font-size:14px}.hvis .rail svg{width:22px;height:22px}.hvis .hearts{display:none}
+@media(max-width:860px){.hero{padding-top:0}.hero .wrap>div:first-child{order:2}.hvis{order:1;min-height:0;height:clamp(380px,100vw,520px);margin:0 calc(-1*max(5vw,16px))}.me{inset:0;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}.me::after{background:radial-gradient(60% 60% at 70% 30%,rgba(238,77,45,.25),transparent 70%)}.hvis .phone{left:auto;right:5%;bottom:4%;width:min(140px,34vw);border-width:5px;border-radius:22px}.hvis .phone .ui,.hvis .rail{display:none}.mebadge{right:auto;left:5%;top:auto;bottom:10%}}
+
 
 /* marquee */
 .marq{background:var(--or);color:#fff;overflow:hidden;white-space:nowrap;font-weight:900;font-size:clamp(18px,2.4vw,26px);padding:14px 0;transform:rotate(-1.2deg);margin:0 -10px}
@@ -405,7 +417,9 @@ footer b{color:#fff}
       <div><b>+R$ 1M</b><span>faturados</span></div>
     </div>
   </div>
-  <div class="phone" aria-label="Vídeo dos bastidores no TikTok">
+  <div class="hvis">
+  <div class="me"><img src="lucas-ziem.webp" alt="Lucas Ziem de braços cruzados no galpão da sua operação" width="1000" height="902" fetchpriority="high"><span class="mebadge"><b>+R$ 1M</b> faturados vendendo online</span></div>
+  <div class="phone" aria-label="Vídeo dos bastidores">
     <div class="screen" id="heroVid">
       <div class="placeholder"><div><div class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></div><b>Bastidores</b>galpão, estoque e expedição do Ziem</div></div>
     </div>
@@ -424,6 +438,7 @@ footer b{color:#fff}
       <div><svg viewBox="0 0 24 24"><path d="M14 4v4C7 9 4 14 3 20c2.5-3.5 6-5.1 11-5.1V19l7-7.5z"/></svg>Enviar</div>
     </div>
   </div>
+</div>
 </div></section>
 
 <div class="marq" aria-hidden="true"><div>
