@@ -243,38 +243,61 @@ p{margin:0}
 .ycta:hover{background:#ffe055}
 .lb .x,.lb .pv,.lb .nx{z-index:1}
 .lb[data-one] .pv,.lb[data-one] .nx{display:none}
-.sys{position:relative;background:radial-gradient(60% 50% at 70% 60%,rgba(238,77,45,.16),transparent 70%)}
-.sstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px auto 0;max-width:900px}
-.sstats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
-.sstats b{display:block;font-size:clamp(24px,3vw,34px);font-weight:900;color:var(--or)}.sstats span{font-size:13px;color:var(--mute)}
-@media(max-width:600px){.sstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.sgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(18px,3vw,36px);align-items:center;margin-top:34px}
-@media(max-width:900px){.sgrid{grid-template-columns:1fr}.bw{order:-1}}
-.sfl{display:grid;gap:10px}
-.sf{position:relative;overflow:hidden;display:flex;gap:14px;align-items:flex-start;text-align:left;padding:16px;border-radius:14px;border:1px solid var(--line);background:#0e0e0e;color:#fff;font:inherit;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
-.sf:hover{transform:translateX(4px);border-color:rgba(238,77,45,.5)}
-.sf[aria-selected=true]{border-color:var(--or);background:linear-gradient(90deg,rgba(238,77,45,.18),#0e0e0e 75%)}
-.sf b{display:block;font-size:16px}.sf small{display:block;color:var(--mute);font-size:14px;margin-top:3px}
-.sfi{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(238,77,45,.15);color:var(--or)}
+.sys{--y:#FFD21F;position:relative;overflow:hidden;padding-top:0;background:radial-gradient(55% 55% at 78% 45%,rgba(255,210,31,.16),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(255,210,31,.08),transparent 70%),#050505}
+.sys::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,210,31,.12) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:radial-gradient(60% 60% at 70% 45%,#000,transparent);mask-image:radial-gradient(60% 60% at 70% 45%,#000,transparent);pointer-events:none}
+.ytick{position:relative;background:var(--y);color:#111;font-weight:900;font-size:13px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;padding:9px 0;margin-bottom:clamp(40px,6vw,72px)}
+.ytick div{display:inline-block;animation:mq 30s linear infinite}
+.ytick span{margin:0 18px}.ytick span::before{content:"●";margin-right:18px;font-size:9px;vertical-align:2px}
+.shead{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.shead{grid-template-columns:1fr}}
+.slogo{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,210,31,.45);background:rgba(255,210,31,.08);border-radius:12px;padding:8px 14px 8px 8px}
+.slogo i{width:34px;height:34px;border-radius:9px;background:var(--y);display:grid;place-items:center}
+.slogo i svg{width:20px;height:20px;color:#111}
+.slogo b{font-weight:900;letter-spacing:.02em;line-height:1}.slogo b small{display:block;color:var(--y);font-size:10px;letter-spacing:.14em}
+.sinc{margin-left:10px;background:var(--y);color:#111;font-weight:900;font-size:11px;padding:3px 8px;border-radius:999px;text-transform:uppercase}
+.stit{font-size:clamp(34px,4.6vw,56px);margin-top:20px;line-height:1.02}
+.stit span{display:inline-block;background:var(--y);color:#111;padding:0 12px 4px;border-radius:10px;transform:rotate(-1.5deg);margin-top:6px}
+.slead{color:#cfcfcf;margin-top:18px;font-size:17px;max-width:52ch}
+.sstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.sstats div{border:1px solid rgba(255,210,31,.25);background:linear-gradient(160deg,rgba(255,210,31,.1),#0b0b0b 70%);border-radius:14px;padding:14px 16px}
+.sstats b{display:block;font-size:clamp(26px,3vw,34px);font-weight:900;color:var(--y);line-height:1.1}.sstats span{font-size:13px;color:var(--mute)}
+.ybtn{background:var(--y);color:#111;margin-top:24px;box-shadow:0 12px 34px -10px rgba(255,210,31,.7)}
+.ybtn:hover{background:#ffe055}
+.sstage{position:relative;perspective:1400px}
+.bw{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(255,210,31,.45);background:#111;box-shadow:0 40px 90px -30px rgba(255,210,31,.45),0 0 0 6px rgba(255,210,31,.06);transform:rotateY(-8deg) rotateX(3deg);transition:transform .6s}
+.sstage:hover .bw{transform:none}
+@media(max-width:900px){.bw{transform:none}}
+.bwbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#161616;border-bottom:1px solid #262626}
+.bwbar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.bwbar i:nth-child(2){background:#febc2e}.bwbar i:nth-child(3){background:#28c840}
+.bwbar span{margin-left:10px;flex:1;background:#0d0d0d;border-radius:6px;padding:4px 10px;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bwbar span::before{content:"🔒 ";font-size:10px}
+.bwscr{position:relative;aspect-ratio:16/10;background:#0a0a0a}
+.bwscr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.03);transition:opacity .6s,transform .9s}
+.bwscr img.on{opacity:1;transform:none}
+.schip{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;background:rgba(10,10,10,.85);backdrop-filter:blur(8px);border:1px solid rgba(255,210,31,.5);border-radius:12px;padding:8px 12px;font-size:13px;color:#ddd;box-shadow:0 10px 30px -10px #000;animation:float 5s ease-in-out infinite}
+.schip b{color:var(--y);font-size:16px}
+.schip.a{left:-14px;bottom:18%}.schip.b{right:-10px;top:-16px;animation-delay:1.2s}
+@media(max-width:600px){.schip.a{left:6px;bottom:-18px}.schip.b{right:6px;top:-18px}}
+.sfl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(34px,5vw,56px)}
+@media(max-width:900px){.sfl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sf{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;text-align:left;padding:18px;border-radius:16px;border:1px solid #242424;background:#0c0c0c;color:#fff;font:inherit;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
+.sf:hover{transform:translateY(-4px);border-color:rgba(255,210,31,.5)}
+.sf[aria-selected=true]{border-color:var(--y);background:linear-gradient(160deg,rgba(255,210,31,.16),#0c0c0c 70%);box-shadow:0 14px 40px -18px rgba(255,210,31,.6)}
+.sf b{display:block;font-size:16px}.sf small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.sfi{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,210,31,.12);color:var(--y)}
 .sfi svg{width:22px;height:22px}
-.sf[aria-selected=true] .sfi{background:var(--or);color:#fff}
-.sfbar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--or)}
+.sf[aria-selected=true] .sfi{background:var(--y);color:#111}
+.sfbar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--y)}
 .sf[aria-selected=true] .sfbar{animation:sfbar 5s linear forwards}
 .sfl.stop .sfbar{animation:none!important;width:0}
 @keyframes sfbar{to{width:100%}}
-@media(max-width:900px){.sfl{grid-template-columns:repeat(2,minmax(0,1fr))}.sf small{display:none}.sf{padding:12px}}
-.bw{border-radius:14px;overflow:hidden;border:1px solid #2f2f2f;background:#111;box-shadow:0 30px 70px -30px rgba(238,77,45,.6),0 0 0 1px rgba(238,77,45,.15)}
-.bwbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#1a1a1a;border-bottom:1px solid #2a2a2a}
-.bwbar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.bwbar i:nth-child(2){background:#febc2e}.bwbar i:nth-child(3){background:#28c840}
-.bwbar span{margin-left:10px;flex:1;background:#0d0d0d;border-radius:6px;padding:4px 10px;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bwscr{position:relative;aspect-ratio:16/10;background:#0a0a0a}
-.bwscr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.02);transition:opacity .6s,transform .8s}
-.bwscr img.on{opacity:1;transform:none}
+@media(max-width:600px){.sf small{display:none}.sf{padding:14px}}
+.sys .note{position:relative}
 .combo{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:stretch;max-width:860px;margin:34px auto 0;text-align:left}
 @media(max-width:760px){.combo{grid-template-columns:1fr}}
 .cb{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .3s,border-color .3s}
 .cb:hover{transform:translateY(-4px);border-color:var(--or)}
-.cbs{border-color:rgba(238,77,45,.6);background:linear-gradient(160deg,rgba(238,77,45,.16),var(--card) 60%)}
+.cbs{border-color:rgba(255,210,31,.6);background:linear-gradient(160deg,rgba(255,210,31,.14),var(--card) 60%)}.cbs .cbl{background:#FFD21F;color:#111}.cbs li svg{color:#FFD21F}.cbs:hover{border-color:#FFD21F}
 .cbl{display:inline-block;background:var(--or);color:#fff;font-weight:900;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:6px}
 .cb h3{font-size:26px;margin:12px 0 14px}
 .cb img{width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:14px;aspect-ratio:16/9;object-fit:cover;object-position:top}
@@ -557,15 +580,24 @@ footer b{color:#fff}
 </div></section>
 <div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="Vídeo dos bastidores"><div class="vbox"><button class="vx" type="button" aria-label="Fechar">✕</button><video id="vplayer" controls playsinline></video></div></div>
 
-<section class="band sys" id="sistema"><div class="wrap">
-  <div class="center"><span class="tag"><i></i>Incluso no combo</span>
-  <h2 class="sec-t" style="margin-top:16px">Sistema <span>Ziem Fornecedores</span></h2>
-  <p class="sec-s">Não é uma lista em PDF. É a plataforma que eu uso pra achar fornecedor, validar produto e controlar o caixa, e você entra junto com o curso.</p></div>
-  <div class="sstats"><div><b>141</b><span>fornecedores cadastrados</span></div><div><b>+48</b><span>novos nos últimos 30 dias</span></div><div><b>50</b><span>produtos validados</span></div><div><b>14</b><span>categorias</span></div></div>
-  <div class="sgrid">
-    <div class="sfl" role="tablist" aria-label="Recursos do sistema"><button type="button" class="sf" role="tab" aria-selected="true" data-i="0"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span><span><b>Produtos validados</b><small>Produtos já analisados, com categoria e fornecedor, pra você chamar no WhatsApp direto.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="1"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l6-4v4l6-4v4l6-4v17z"/><path d="M7 17h2M11 17h2M15 17h2"/></svg></span><span><b>+140 fornecedores verificados</b><small>Fabricantes, distribuidores e importadores, com filtro por pedido mínimo, estado e tipo.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="2"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></span><span><b>Fornecedor novo todo dia</b><small>A aba de novidades mostra o que entrou: só nos últimos 30 dias foram 48 fornecedores novos.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="3"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span><b>Gestão de caixa</b><small>Fluxo de caixa, contas a pagar e receber, estoque e metas num painel só.</small></span><i class="sfbar"></i></button></div>
-    <div class="bw"><div class="bwbar"><i></i><i></i><i></i><span id="bwurl">rumofornecedores.com/app/produtos</span></div><div class="bwscr" id="bwscr"><img src="sistema-produtos.jpg" alt="Tela de produtos validados do Sistema Ziem Fornecedores" data-u="produtos" width="1280" height="800" loading="lazy" class="on"><img src="sistema-fornecedores.jpg" alt="Tela de +140 fornecedores verificados do Sistema Ziem Fornecedores" data-u="fornecedores" width="1280" height="800" loading="lazy"><img src="sistema-novidades.jpg" alt="Tela de fornecedor novo todo dia do Sistema Ziem Fornecedores" data-u="novidades" width="1280" height="800" loading="lazy"><img src="sistema-caixa.jpg" alt="Tela de gestão de caixa do Sistema Ziem Fornecedores" data-u="caixa" width="1280" height="800" loading="lazy"></div></div>
+<section class="band sys" id="sistema">
+  <div class="ytick" aria-hidden="true"><div><span>FORNECEDORES NACIONAIS E IMPORTADOS</span><span>PRODUTOS VALIDADOS</span><span>FORNECEDOR NOVO TODO DIA</span><span>GESTÃO DE CAIXA</span><span>CALCULADORA DE PRECIFICAÇÃO</span><span>PESQUISA COM IA</span><span>FORNECEDORES NACIONAIS E IMPORTADOS</span><span>PRODUTOS VALIDADOS</span><span>FORNECEDOR NOVO TODO DIA</span><span>GESTÃO DE CAIXA</span><span>CALCULADORA DE PRECIFICAÇÃO</span><span>PESQUISA COM IA</span></div></div>
+  <div class="wrap">
+  <div class="shead">
+    <div>
+      <span class="slogo"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></i><b>ZIEM<small>FORNECEDORES</small></b><em class="sinc">Incluso no combo</em></span>
+      <h2 class="stit">O sistema que te mostra <span>onde comprar.</span></h2>
+      <p class="slead">Não é uma lista em PDF. É a plataforma que eu uso pra achar fornecedor, validar produto e controlar o caixa, e você entra junto com o curso.</p>
+      <div class="sstats"><div><b>141</b><span>fornecedores cadastrados</span></div><div><b>+48</b><span>novos nos últimos 30 dias</span></div><div><b>50</b><span>produtos validados</span></div><div><b>14</b><span>categorias</span></div></div>
+      <a class="btn ybtn cta" href="https://pay.cakto.com.br/k6m7hh7">Quero o curso + sistema</a>
+    </div>
+    <div class="sstage">
+      <span class="schip b"><b>+48</b> fornecedores novos este mês</span>
+      <div class="bw"><div class="bwbar"><i></i><i></i><i></i><span id="bwurl">rumofornecedores.com/app/produtos</span></div><div class="bwscr" id="bwscr"><img src="sistema-produtos.jpg" alt="Tela de produtos validados do Sistema Ziem Fornecedores" data-u="produtos" width="1280" height="800" loading="lazy" class="on"><img src="sistema-fornecedores.jpg" alt="Tela de +140 fornecedores verificados do Sistema Ziem Fornecedores" data-u="fornecedores" width="1280" height="800" loading="lazy"><img src="sistema-novidades.jpg" alt="Tela de fornecedor novo todo dia do Sistema Ziem Fornecedores" data-u="novidades" width="1280" height="800" loading="lazy"><img src="sistema-caixa.jpg" alt="Tela de gestão de caixa do Sistema Ziem Fornecedores" data-u="caixa" width="1280" height="800" loading="lazy"></div></div>
+      <span class="schip a">✓ <b>Verificados</b> pela equipe Ziem</span>
+    </div>
   </div>
+  <div class="sfl sgrid" role="tablist" aria-label="Recursos do sistema"><button type="button" class="sf" role="tab" aria-selected="true" data-i="0"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span><span><b>Produtos validados</b><small>Produtos já analisados, com categoria e fornecedor, pra você chamar no WhatsApp direto.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="1"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l6-4v4l6-4v4l6-4v17z"/><path d="M7 17h2M11 17h2M15 17h2"/></svg></span><span><b>+140 fornecedores verificados</b><small>Fabricantes, distribuidores e importadores, com filtro por pedido mínimo, estado e tipo.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="2"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></span><span><b>Fornecedor novo todo dia</b><small>A aba de novidades mostra o que entrou: só nos últimos 30 dias foram 48 fornecedores novos.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="3"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span><b>Gestão de caixa</b><small>Fluxo de caixa, contas a pagar e receber, estoque e metas num painel só.</small></span><i class="sfbar"></i></button></div>
   <p class="note">Telas reais do sistema. Nomes e contatos dos fornecedores ficam borrados aqui e liberados para quem entra.</p>
 </div></section>
 
@@ -761,7 +793,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mark=(sel,cls='',step=.08)=>document.querySelectorAll(sel).forEach((el,i)=>{el.classList.add('rv');if(cls)el.classList.add(cls);el.style.setProperty('--d',(i%6*step)+'s')});
 mark('.band:not(.hero) h2:not(.sxt)');mark('.band .tag:not(.hero .tag)');mark('.band .lead');
 mark('.truth','l',.1);mark('.mod','',.07);mark('.bx','z',.1);mark('.who>div','',.12);mark('.sec-t');mark('.sec-s');mark('.car','',.1);
-mark('.sxi','l');mark('.guar','z');mark('.faq details','',.06);mark('.agents div','',.1);mark('.cats div','',.05);mark('.sf','l',.08);mark('.bw','z');mark('.sstats div','',.08);mark('.cb','',.12);mark('.thumbs figure','z',.05);
+mark('.sxi','l');mark('.guar','z');mark('.faq details','',.06);mark('.agents div','',.1);mark('.cats div','',.05);mark('.sf','',.08);mark('.sstage','r');mark('.slogo');mark('.stit');mark('.slead');mark('.sstats div','',.08);mark('.cb','',.12);mark('.thumbs figure','z',.05);
 document.querySelectorAll('.cm').forEach((c,i)=>c.style.setProperty('--d',(i*.12)+'s'));
 document.querySelectorAll('.trail span').forEach((c,i)=>c.style.setProperty('--d',(i*.07)+'s'));
 document.querySelectorAll('.stack li').forEach((c,i)=>c.style.setProperty('--d',(i*.12)+'s'));
