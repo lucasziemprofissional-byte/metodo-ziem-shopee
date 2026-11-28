@@ -309,6 +309,52 @@ p{margin:0}
 .cbbonus span{color:var(--mute);font-weight:700;align-self:center}
 .cbbonus b{background:#111;border:1px dashed rgba(37,244,161,.5);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px}
 .cbtag{display:inline-block;background:rgba(238,77,45,.15);color:var(--or2);border:1px solid rgba(238,77,45,.5);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
+.ck{position:relative;max-width:1040px;margin:36px auto 0;border-radius:26px;padding:2px;background:conic-gradient(from var(--ang,0deg),#EE4D2D,#ffb36b,#FFD21F,#EE4D2D 40%,#2a2a2a 55%,#2a2a2a 85%,#EE4D2D);animation:ckspin 6s linear infinite;box-shadow:0 40px 100px -40px rgba(238,77,45,.8)}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes ckspin{to{--ang:360deg}}
+.ckin{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border-radius:24px;overflow:hidden;background:#0a0a0a}
+@media(max-width:860px){.ckin{grid-template-columns:1fr}}
+.ckl{padding:clamp(20px,3vw,32px)}
+.ckhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.ckhead b{font-size:18px}.ckhead span{color:var(--mute);font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.oi{display:flex;align-items:center;gap:14px;padding:14px;border-radius:14px;background:#111;border:1px solid #1f1f1f;text-align:left;transition:transform .25s,border-color .25s}
+.oi:hover{transform:translateX(4px);border-color:rgba(238,77,45,.5)}
+.oic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(238,77,45,.15);color:var(--or)}
+.oic svg{width:22px;height:22px}
+.oit{flex:1}.oit em{font-style:normal;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--or2)}.oit b{display:block;font-size:16px;line-height:1.25}.oit small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.oiv{flex:none;font-size:14px;font-weight:800;white-space:nowrap}.oiv s{color:var(--mute)}.oiv i{font-style:normal;color:var(--ok);background:rgba(37,244,161,.1);border:1px solid rgba(37,244,161,.35);border-radius:999px;padding:3px 10px}
+.oi.cur{border-color:rgba(238,77,45,.35)}
+.oi.sisi{border-color:rgba(255,210,31,.4);background:linear-gradient(90deg,rgba(255,210,31,.1),#111 60%)}.oi.sisi .oic{background:#FFD21F;color:#111}.oi.sisi .oit em{color:#FFD21F}
+.oi.bon .oic{background:rgba(37,244,161,.1);color:var(--ok)}.oi.bon .oit em{color:var(--ok)}
+@media(max-width:480px){.oit small{display:none}.oi{padding:12px}}
+.ckr{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(26px,4vw,40px) clamp(20px,3vw,34px);background:radial-gradient(90% 70% at 50% 0%,rgba(238,77,45,.35),transparent 70%),linear-gradient(180deg,#160804,#0a0a0a)}
+@media(min-width:861px){.ckr{border-left:1px dashed rgba(255,255,255,.12)}}
+.ckbadge{background:var(--or);color:#fff;font-weight:900;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;box-shadow:0 0 24px rgba(238,77,45,.6)}
+.ckde{color:var(--mute);margin-top:18px}
+.ckx{font-weight:900;line-height:1;margin-top:6px;font-size:clamp(54px,7vw,78px);letter-spacing:-.03em;white-space:nowrap;text-shadow:0 0 40px rgba(238,77,45,.5)}
+.ckx small{font-size:.32em;color:var(--or2);margin-right:6px;vertical-align:.9em;letter-spacing:0}.ckx sup{font-size:.45em;vertical-align:.75em}
+.ckav{margin-top:8px;color:#ddd;font-size:17px}.ckav b{color:#fff}
+.ckbtn{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin-top:24px;min-height:68px;border-radius:14px;text-decoration:none;color:#fff;font-weight:900;font-size:20px;text-transform:uppercase;letter-spacing:.02em;background:linear-gradient(180deg,#ff6a3d,#EE4D2D 55%,#d63d1f);box-shadow:0 18px 40px -12px rgba(238,77,45,.9),inset 0 1px 0 rgba(255,255,255,.35);animation:pulseBtn 2.4s infinite;transition:transform .2s}
+.ckbtn:hover{transform:translateY(-3px) scale(1.01)}
+.ckbtn svg{width:24px;height:24px;transition:transform .2s}.ckbtn:hover svg{transform:translateX(4px)}
+.ckbtn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-120%);animation:shine 2.8s 1s infinite}
+.ckbtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ckpay{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.ckpay span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#ddd;background:#141414;border:1px solid #262626;border-radius:999px;padding:6px 12px}
+.ckpay svg{width:15px;height:15px;color:var(--ok)}
+.cksec{display:flex;align-items:center;gap:6px;margin-top:14px;font-size:12px;color:var(--mute)}.cksec svg{width:14px;height:14px}
+.gt{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;max-width:1040px;margin:30px auto 0;padding:clamp(22px,3vw,34px);border-radius:24px;background:linear-gradient(135deg,rgba(37,244,161,.08),#0d0d0d 45%);border:1px solid rgba(37,244,161,.25);text-align:left}
+@media(max-width:640px){.gt{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.gtseal{width:clamp(140px,18vw,190px);filter:drop-shadow(0 16px 30px rgba(238,77,45,.45))}
+.gtseal svg{width:100%;height:auto;display:block;overflow:visible}
+.gtrot{transform-origin:100px 100px;animation:spin 18s linear infinite}
+.gtk{display:inline-flex;align-items:center;gap:8px;color:var(--ok);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.06em}.gtk svg{width:18px;height:18px}
+.gttx h3{font-size:clamp(24px,3vw,32px);margin-top:8px}
+.gttx p{color:#cfcfcf;margin-top:10px;max-width:60ch}
+.gtchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+@media(max-width:640px){.gtchips{justify-content:center}}
+.gtchips span{display:inline-flex;align-items:center;gap:6px;background:#111;border:1px solid #262626;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.gtchips svg{width:14px;height:14px;color:var(--ok)}
 .res{background:linear-gradient(180deg,#000,#0f0502 40%,#000)}
 .resnum{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .resnum div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
@@ -657,25 +703,39 @@ footer b{color:#fff}
   </div>
 </div></section>
 
-<section class="band offer" id="oferta"><div class="wrap center">
-  <span class="tag"><i></i>Oferta de hoje</span>
-  <h2 style="margin-top:16px">Combo completo: curso + sistema.</h2>
-  <p class="lead">O curso te ensina a vender. O sistema te entrega onde comprar. Os dois por um preço só.</p>
-  <div class="combo">
-    <div class="cb"><span class="cbl">Curso</span><h3>Método Ziem</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>49 aulas em 9 módulos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Shopee Ads e Sistema 2 Minutos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Métodos secretos de ranqueamento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Acesso vitalício</li></ul></div>
-    <div class="cbplus" aria-hidden="true">+</div>
-    <div class="cb cbs"><span class="cbl">Sistema</span><h3>Ziem Fornecedores</h3><img src="sistema-produtos.jpg" alt="" loading="lazy"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>+140 fornecedores verificados</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Produtos validados</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Fornecedor novo todo dia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Gestão de caixa e calculadora</li></ul></div>
+<section class="band offer" id="oferta"><div class="wrap">
+  <div class="center"><span class="tag"><i></i>Oferta de hoje</span>
+  <h2 class="sec-t" style="margin-top:16px">Garanta o <span>combo completo.</span></h2>
+  <p class="sec-s">O curso te ensina a vender. O sistema te mostra onde comprar. Os dois por um preço só.</p></div>
+  <div class="ck">
+    <div class="ckin">
+      <div class="ckl">
+        <div class="ckhead"><b>Tudo o que você recebe</b><span>5 itens</span></div>
+        <ul class="olist"><li class="oi cur"><span class="oic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l5 2-5 2z" fill="currentColor"/><path d="M8 21h8"/></svg></span><span class="oit"><em>Curso</em><b>Método Ziem completo</b><small>49 aulas · 9 módulos · Shopee Ads e Sistema 2 Minutos · acesso vitalício</small></span><span class="oiv"><s>R$ 497</s></span></li><li class="oi sisi"><span class="oic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></span><span class="oit"><em>Sistema</em><b>Ziem Fornecedores</b><small>+140 fornecedores verificados · produtos validados · fornecedor novo todo dia · gestão de caixa</small></span><span class="oiv"><i>Incluso</i></span></li><li class="oi bon"><span class="oic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M12 8v13M12 8S10 3 7.5 4 9 8 12 8s4.5-3 4.5-4S12 8 12 8"/></svg></span><span class="oit"><em>Bônus</em><b>Projeto 17 Dias</b><small>Um produto real do zero a R$ 1.000/dia, documentado</small></span><span class="oiv"><i>Grátis</i></span></li><li class="oi bon"><span class="oic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M12 8v13M12 8S10 3 7.5 4 9 8 12 8s4.5-3 4.5-4S12 8 12 8"/></svg></span><span class="oit"><em>Bônus</em><b>Método Fonte das Fontes</b><small>6 aulas para minerar fornecedores e negociar atacado</small></span><span class="oiv"><i>Grátis</i></span></li><li class="oi bon"><span class="oic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M12 8v13M12 8S10 3 7.5 4 9 8 12 8s4.5-3 4.5-4S12 8 12 8"/></svg></span><span class="oit"><em>Bônus</em><b>3 agentes de I.A.</b><small>PhotoZiem · AnúncioZiem · ZiemAds</small></span><span class="oiv"><i>Grátis</i></span></li></ul>
+      </div>
+      <div class="ckr">
+        <span class="ckbadge">Combo Curso + Sistema</span>
+        <div class="ckde">De <s>R$ 497</s> por apenas</div>
+        <div class="ckx"><small>12x</small>R$ 26<sup>,92</sup></div>
+        <div class="ckav">ou <b>R$ 197</b> à vista no PIX</div>
+        <a class="ckbtn cta" href="https://pay.cakto.com.br/k6m7hh7"><span>Garantir o combo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="ckpay"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l3.6 3.6-3.6 3.6-3.6-3.6zM5.6 8.9l3.6 3.6-3.6 3.6L2 12.5zm12.8 0L22 12.5l-3.6 3.6-3.6-3.6zM12 15.3l3.6 3.6-3.6 3.6-3.6-3.6z"/></svg>PIX libera em 1 min</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>Cartão em até 12x</span></div>
+        <div class="cksec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura · acesso imediato no e-mail</div>
+      </div>
+    </div>
   </div>
-  <div class="cbbonus"><span>+ Bônus:</span><b>Projeto 17 Dias</b><b>Método Fonte das Fontes</b><b>3 agentes de I.A.</b></div>
-  <div class="box">
-    <span class="cbtag">Combo Curso + Sistema</span>
-    <div class="total"><div class="de">De <s>R$ 497</s> por apenas</div><div class="x">12x R$ 26,92</div><div class="av">ou R$ 197 à vista</div></div>
-    <a class="btn big cta" href="https://pay.cakto.com.br/k6m7hh7">Quero o combo Curso + Sistema</a>
-    <div class="pay"><span>PIX libera em 1 min</span><span>Cartão em até 12x</span><span>Compra 100% segura</span></div>
-  </div>
-  <div class="guar" style="text-align:left">
-    <div class="seal"><div><b>7</b>DIAS</div></div>
-    <div><h3>Garantia incondicional de 7 dias</h3><p>Entra, assiste às primeiras aulas e vê a lógica de validação e precificação. Se em 7 dias achar que não agregou, pede o reembolso e recebe 100% de volta, sem perguntas.</p></div>
+  <div class="gt">
+    <div class="gtseal" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="gcirc" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset="1" stop-color="#EE4D2D"/></linearGradient></defs>
+      <g class="gtrot"><circle cx="100" cy="100" r="96" fill="url(#gg)"/><circle cx="100" cy="100" r="86" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 5"/><text font-size="13" font-weight="900" letter-spacing="3" fill="#fff"><textPath href="#gcirc">GARANTIA INCONDICIONAL • RISCO ZERO • GARANTIA INCONDICIONAL • RISCO ZERO •</textPath></text></g>
+      <circle cx="100" cy="100" r="58" fill="#0b0b0b"/><text x="100" y="104" text-anchor="middle" font-size="56" font-weight="900" fill="#fff">7</text><text x="100" y="132" text-anchor="middle" font-size="15" font-weight="900" letter-spacing="3" fill="#EE4D2D">DIAS</text></svg>
+    </div>
+    <div class="gttx">
+      <span class="gtk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Risco zero pra você</span>
+      <h3>Garantia incondicional de 7 dias</h3>
+      <p>Entra, assiste às primeiras aulas e explora o sistema. Se em 7 dias achar que não valeu, pede o reembolso e recebe 100% do valor de volta. Sem perguntas e sem letras miúdas.</p>
+      <div class="gtchips"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Sem burocracia</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Reembolso integral</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>O risco é todo meu</span></div>
+    </div>
   </div>
 </div></section>
 
@@ -793,7 +853,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mark=(sel,cls='',step=.08)=>document.querySelectorAll(sel).forEach((el,i)=>{el.classList.add('rv');if(cls)el.classList.add(cls);el.style.setProperty('--d',(i%6*step)+'s')});
 mark('.band:not(.hero) h2:not(.sxt)');mark('.band .tag:not(.hero .tag)');mark('.band .lead');
 mark('.truth','l',.1);mark('.mod','',.07);mark('.bx','z',.1);mark('.who>div','',.12);mark('.sec-t');mark('.sec-s');mark('.car','',.1);
-mark('.sxi','l');mark('.guar','z');mark('.faq details','',.06);mark('.agents div','',.1);mark('.cats div','',.05);mark('.sf','',.08);mark('.sstage','r');mark('.slogo');mark('.stit');mark('.slead');mark('.sstats div','',.08);mark('.cb','',.12);mark('.thumbs figure','z',.05);
+mark('.sxi','l');mark('.guar','z');mark('.faq details','',.06);mark('.agents div','',.1);mark('.cats div','',.05);mark('.sf','',.08);mark('.sstage','r');mark('.slogo');mark('.stit');mark('.slead');mark('.sstats div','',.08);mark('.oi','l',.08);mark('.ck','z');mark('.gt','',.1);mark('.thumbs figure','z',.05);
 document.querySelectorAll('.cm').forEach((c,i)=>c.style.setProperty('--d',(i*.12)+'s'));
 document.querySelectorAll('.trail span').forEach((c,i)=>c.style.setProperty('--d',(i*.07)+'s'));
 document.querySelectorAll('.stack li').forEach((c,i)=>c.style.setProperty('--d',(i*.12)+'s'));
