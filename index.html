@@ -243,6 +243,49 @@ p{margin:0}
 .ycta:hover{background:#ffe055}
 .lb .x,.lb .pv,.lb .nx{z-index:1}
 .lb[data-one] .pv,.lb[data-one] .nx{display:none}
+.sys{position:relative;background:radial-gradient(60% 50% at 70% 60%,rgba(238,77,45,.16),transparent 70%)}
+.sstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px auto 0;max-width:900px}
+.sstats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.sstats b{display:block;font-size:clamp(24px,3vw,34px);font-weight:900;color:var(--or)}.sstats span{font-size:13px;color:var(--mute)}
+@media(max-width:600px){.sstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(18px,3vw,36px);align-items:center;margin-top:34px}
+@media(max-width:900px){.sgrid{grid-template-columns:1fr}.bw{order:-1}}
+.sfl{display:grid;gap:10px}
+.sf{position:relative;overflow:hidden;display:flex;gap:14px;align-items:flex-start;text-align:left;padding:16px;border-radius:14px;border:1px solid var(--line);background:#0e0e0e;color:#fff;font:inherit;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
+.sf:hover{transform:translateX(4px);border-color:rgba(238,77,45,.5)}
+.sf[aria-selected=true]{border-color:var(--or);background:linear-gradient(90deg,rgba(238,77,45,.18),#0e0e0e 75%)}
+.sf b{display:block;font-size:16px}.sf small{display:block;color:var(--mute);font-size:14px;margin-top:3px}
+.sfi{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(238,77,45,.15);color:var(--or)}
+.sfi svg{width:22px;height:22px}
+.sf[aria-selected=true] .sfi{background:var(--or);color:#fff}
+.sfbar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--or)}
+.sf[aria-selected=true] .sfbar{animation:sfbar 5s linear forwards}
+.sfl.stop .sfbar{animation:none!important;width:0}
+@keyframes sfbar{to{width:100%}}
+@media(max-width:900px){.sfl{grid-template-columns:repeat(2,minmax(0,1fr))}.sf small{display:none}.sf{padding:12px}}
+.bw{border-radius:14px;overflow:hidden;border:1px solid #2f2f2f;background:#111;box-shadow:0 30px 70px -30px rgba(238,77,45,.6),0 0 0 1px rgba(238,77,45,.15)}
+.bwbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#1a1a1a;border-bottom:1px solid #2a2a2a}
+.bwbar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.bwbar i:nth-child(2){background:#febc2e}.bwbar i:nth-child(3){background:#28c840}
+.bwbar span{margin-left:10px;flex:1;background:#0d0d0d;border-radius:6px;padding:4px 10px;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bwscr{position:relative;aspect-ratio:16/10;background:#0a0a0a}
+.bwscr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.02);transition:opacity .6s,transform .8s}
+.bwscr img.on{opacity:1;transform:none}
+.combo{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:stretch;max-width:860px;margin:34px auto 0;text-align:left}
+@media(max-width:760px){.combo{grid-template-columns:1fr}}
+.cb{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .3s,border-color .3s}
+.cb:hover{transform:translateY(-4px);border-color:var(--or)}
+.cbs{border-color:rgba(238,77,45,.6);background:linear-gradient(160deg,rgba(238,77,45,.16),var(--card) 60%)}
+.cbl{display:inline-block;background:var(--or);color:#fff;font-weight:900;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+.cb h3{font-size:26px;margin:12px 0 14px}
+.cb img{width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:14px;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.cb ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.cb li{display:flex;gap:10px;align-items:flex-start}
+.cb li svg{flex:none;width:18px;height:18px;color:var(--ok);margin-top:3px}
+.cbplus{align-self:center;justify-self:center;width:54px;height:54px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-size:32px;font-weight:900;box-shadow:0 0 30px rgba(238,77,45,.6);animation:beat 1.8s ease-in-out infinite}
+.cbbonus{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px auto 0;max-width:860px}
+.cbbonus span{color:var(--mute);font-weight:700;align-self:center}
+.cbbonus b{background:#111;border:1px dashed rgba(37,244,161,.5);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px}
+.cbtag{display:inline-block;background:rgba(238,77,45,.15);color:var(--or2);border:1px solid rgba(238,77,45,.5);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
 .res{background:linear-gradient(180deg,#000,#0f0502 40%,#000)}
 .resnum{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .resnum div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
@@ -393,7 +436,7 @@ footer b{color:#fff}
 
 <header class="top"><div class="wrap">
   <a class="logo" href="#"><b>Z</b>Método Ziem</a>
-  <nav class="tabs"><a href="#modulos">Aulas</a><a href="#bonus">Bônus</a><a href="#secretos">Secretos</a><a href="#resultados">Resultados</a><a href="#bastidores">Bastidores</a><a href="#faq">Dúvidas</a></nav>
+  <nav class="tabs"><a href="#modulos">Aulas</a><a href="#sistema">Sistema</a><a href="#bonus">Bônus</a><a href="#secretos">Secretos</a><a href="#resultados">Resultados</a><a href="#bastidores">Bastidores</a><a href="#faq">Dúvidas</a></nav>
   <a class="btn cta" href="#oferta">Quero entrar</a>
 </div></header>
 
@@ -514,19 +557,31 @@ footer b{color:#fff}
 </div></section>
 <div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="Vídeo dos bastidores"><div class="vbox"><button class="vx" type="button" aria-label="Fechar">✕</button><video id="vplayer" controls playsinline></video></div></div>
 
+<section class="band sys" id="sistema"><div class="wrap">
+  <div class="center"><span class="tag"><i></i>Incluso no combo</span>
+  <h2 class="sec-t" style="margin-top:16px">Sistema <span>Ziem Fornecedores</span></h2>
+  <p class="sec-s">Não é uma lista em PDF. É a plataforma que eu uso pra achar fornecedor, validar produto e controlar o caixa, e você entra junto com o curso.</p></div>
+  <div class="sstats"><div><b>141</b><span>fornecedores cadastrados</span></div><div><b>+48</b><span>novos nos últimos 30 dias</span></div><div><b>50</b><span>produtos validados</span></div><div><b>14</b><span>categorias</span></div></div>
+  <div class="sgrid">
+    <div class="sfl" role="tablist" aria-label="Recursos do sistema"><button type="button" class="sf" role="tab" aria-selected="true" data-i="0"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span><span><b>Produtos validados</b><small>Produtos já analisados, com categoria e fornecedor, pra você chamar no WhatsApp direto.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="1"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l6-4v4l6-4v4l6-4v17z"/><path d="M7 17h2M11 17h2M15 17h2"/></svg></span><span><b>+140 fornecedores verificados</b><small>Fabricantes, distribuidores e importadores, com filtro por pedido mínimo, estado e tipo.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="2"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></span><span><b>Fornecedor novo todo dia</b><small>A aba de novidades mostra o que entrou: só nos últimos 30 dias foram 48 fornecedores novos.</small></span><i class="sfbar"></i></button><button type="button" class="sf" role="tab" aria-selected="false" data-i="3"><span class="sfi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span><b>Gestão de caixa</b><small>Fluxo de caixa, contas a pagar e receber, estoque e metas num painel só.</small></span><i class="sfbar"></i></button></div>
+    <div class="bw"><div class="bwbar"><i></i><i></i><i></i><span id="bwurl">rumofornecedores.com/app/produtos</span></div><div class="bwscr" id="bwscr"><img src="sistema-produtos.jpg" alt="Tela de produtos validados do Sistema Ziem Fornecedores" data-u="produtos" width="1280" height="800" loading="lazy" class="on"><img src="sistema-fornecedores.jpg" alt="Tela de +140 fornecedores verificados do Sistema Ziem Fornecedores" data-u="fornecedores" width="1280" height="800" loading="lazy"><img src="sistema-novidades.jpg" alt="Tela de fornecedor novo todo dia do Sistema Ziem Fornecedores" data-u="novidades" width="1280" height="800" loading="lazy"><img src="sistema-caixa.jpg" alt="Tela de gestão de caixa do Sistema Ziem Fornecedores" data-u="caixa" width="1280" height="800" loading="lazy"></div></div>
+  </div>
+  <p class="note">Telas reais do sistema. Nomes e contatos dos fornecedores ficam borrados aqui e liberados para quem entra.</p>
+</div></section>
+
 <section class="band" id="bonus"><div class="wrap">
   <span class="tag">Incluso nos R$ 197</span>
-  <h2 style="margin-top:16px">Além do curso, você leva a lista de fornecedores.</h2>
-  <p class="lead">Não adianta saber escolher o produto e travar em “onde eu compro isso com preço pra revender?”. Por isso entra junto:</p>
+  <h2 style="margin-top:16px">E ainda leva 3 bônus.</h2>
+  <p class="lead">Além do curso e do sistema, você recebe o que eu uso pra acelerar a operação:</p>
   <div class="bonus">
     <div class="bx hl">
       <div>
         <span class="val">Bônus 01 · <s>R$ 297</s> hoje grátis</span>
-        <h3>Lista de Fornecedores Validados + Método Fonte das Fontes</h3>
-        <p>Contatos diretos de fabricantes e importadoras nos maiores polos do Brasil (Brás, Pari, 25 de Março e polos calçadistas), preparados para atender quem está começando.</p>
-        <ul class="ticks"><li>WhatsApp direto do televendas ou gerente</li><li>Catálogo atualizado com fotos prontas</li><li>Pedido mínimo flexível para iniciantes</li><li>6 aulas para minerar fornecedores e negociar atacado</li></ul>
+        <h3>Método Fonte das Fontes</h3>
+        <p>6 aulas para você minerar fornecedores sozinho, negociar preço de atacado e nunca depender de lista pronta.</p>
+        <ul class="ticks"><li>Garimpo e Método ProCep na prática</li><li>Como negociar condições de atacado</li><li>Importação simplificada</li><li>O que evitar pra não cair em golpe</li></ul>
       </div>
-      <div style="display:grid;gap:12px"><div class="cats" id="cats"></div><div class="thumbs" id="fdf"></div></div>
+      <div class="thumbs" id="fdf"></div>
     </div>
     <div class="bx">
       <div>
@@ -572,16 +627,18 @@ footer b{color:#fff}
 
 <section class="band offer" id="oferta"><div class="wrap center">
   <span class="tag"><i></i>Oferta de hoje</span>
-  <h2 style="margin-top:16px">Tudo isso por menos que um pedido de estoque.</h2>
+  <h2 style="margin-top:16px">Combo completo: curso + sistema.</h2>
+  <p class="lead">O curso te ensina a vender. O sistema te entrega onde comprar. Os dois por um preço só.</p>
+  <div class="combo">
+    <div class="cb"><span class="cbl">Curso</span><h3>Método Ziem</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>49 aulas em 9 módulos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Shopee Ads e Sistema 2 Minutos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Métodos secretos de ranqueamento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Acesso vitalício</li></ul></div>
+    <div class="cbplus" aria-hidden="true">+</div>
+    <div class="cb cbs"><span class="cbl">Sistema</span><h3>Ziem Fornecedores</h3><img src="sistema-produtos.jpg" alt="" loading="lazy"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>+140 fornecedores verificados</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Produtos validados</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Fornecedor novo todo dia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Gestão de caixa e calculadora</li></ul></div>
+  </div>
+  <div class="cbbonus"><span>+ Bônus:</span><b>Projeto 17 Dias</b><b>Método Fonte das Fontes</b><b>3 agentes de I.A.</b></div>
   <div class="box">
-    <ul class="stack">
-      <li><span><b>Método Ziem completo</b><small>49 aulas · 9 módulos · Sistema 2 Minutos de Ads</small></span><span>R$ 497</span></li>
-      <li><span><b>Lista de Fornecedores + Fonte das Fontes</b><small>contatos diretos + 6 aulas</small></span><span>R$ 297</span></li>
-      <li><span><b>Projeto 17 Dias</b><small>caso real documentado</small></span><span>R$ 497</span></li>
-      <li><span><b>Pack 3 agentes de I.A.</b><small>PhotoZiem · AnúncioZiem · ZiemAds</small></span><span class="inc">incluso</span></li>
-    </ul>
-    <div class="total"><div class="de">De <s>R$ 1.291</s> por apenas</div><div class="x">12x R$ 26,92</div><div class="av">ou R$ 197 à vista</div></div>
-    <a class="btn big cta" href="https://pay.cakto.com.br/k6m7hh7">Quero o Método Ziem + fornecedores</a>
+    <span class="cbtag">Combo Curso + Sistema</span>
+    <div class="total"><div class="de">De <s>R$ 497</s> por apenas</div><div class="x">12x R$ 26,92</div><div class="av">ou R$ 197 à vista</div></div>
+    <a class="btn big cta" href="https://pay.cakto.com.br/k6m7hh7">Quero o combo Curso + Sistema</a>
     <div class="pay"><span>PIX libera em 1 min</span><span>Cartão em até 12x</span><span>Compra 100% segura</span></div>
   </div>
   <div class="guar" style="text-align:left">
@@ -642,7 +699,7 @@ const FAQ = [
  ["Nunca vendi na Shopee. Serve para mim?","Sim. O curso começa pelos fundamentos e foi montado para quem precisa entender o processo desde o início, com passo a passo prático e sem jargão."],
  ["Já vendo na Shopee. Ainda vale a pena?","Vale. Você organiza a operação, confere se a sua precificação está deixando lucro de verdade e aprende o Sistema 2 Minutos para escalar com Ads."],
  ["Preciso ter estoque para começar a assistir?","Não. O ideal é justamente assistir antes: você aprende a validar o produto e calcular a margem antes de colocar dinheiro em estoque."],
- ["A lista de fornecedores vem junto?","Vem. A Lista de Fornecedores Validados e as 6 aulas do Método Fonte das Fontes já estão inclusas nos R$ 197."],
+ ["O sistema de fornecedores vem junto?","Vem. O combo inclui o curso Método Ziem e o acesso ao Sistema Ziem Fornecedores, com fornecedores verificados, produtos validados e gestão de caixa."],
  ["Vou aprender Shopee Ads?","Sim. O módulo 09 é inteiro de Shopee Ads, com o framework do Sistema 2 Minutos e como interpretar as métricas."],
  ["Quanto custa?","12x de R$ 26,92 ou R$ 197 à vista. Pagamento único, acesso vitalício, sem mensalidade."],
  ["Quando recebo o acesso?","Logo após a confirmação do pagamento. PIX e cartão liberam em menos de 1 minuto no seu e-mail cadastrado."]
@@ -657,11 +714,15 @@ $('cms').innerHTML = ERROS.map((e,i)=>`<div class="cm"><div class="a">${e[0][0].
 
 $('mods').innerHTML = MODS.map((m,i)=>`<article class="mod"><div class="cv"><img src="${IMG}2026/10/c${i+1}.webp" alt="Módulo ${i+1}: ${m[0]}" loading="lazy"><em>${m[1]} aulas</em></div><div class="bd"><h3>${String(i+1).padStart(2,'0')} · ${m[0]}</h3><p>${m[2]}</p></div><details><summary>Ver aulas</summary><ul>${m[3].map(a=>`<li>${a}</li>`).join('')}</ul></details></article>`).join('');
 $('trail').innerHTML = ["Produto","Validação","Preço","Anúncio","Venda","Operação","Gestão","Ads"].map(s=>`<span>${s}</span>`).join('');
-$('cats').innerHTML = CATS.map(c=>`<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
 $('fdf').innerHTML = FDF.map(f=>`<figure><img src="${IMG}${f[1]}" alt="${f[0]}" loading="lazy"><figcaption>${f[0]}</figcaption></figure>`).join('');
 $('faqs').innerHTML = FAQ.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 
 const wall=$('wall');
+const sfs=[...document.querySelectorAll('.sf')],simgs=[...document.querySelectorAll('#bwscr img')];let si=0,sauto=true,stimer;
+const spick=i=>{si=i;sfs.forEach((b,k)=>b.setAttribute('aria-selected',k===i));simgs.forEach((im,k)=>{im.classList.toggle('on',k===i);if(k===i)im.loading='eager'});$('bwurl').textContent='rumofornecedores.com/app/'+simgs[i].dataset.u};
+const snext=()=>{if(sauto){spick((si+1)%sfs.length);stimer=setTimeout(snext,5000)}};
+sfs.forEach((b,i)=>b.addEventListener('click',()=>{sauto=false;clearTimeout(stimer);document.querySelector('.sfl').classList.add('stop');spick(i)}));
+const sio=new IntersectionObserver(es=>{if(es[0].isIntersecting){simgs.forEach(im=>im.loading='eager');stimer=setTimeout(snext,5000);sio.disconnect()}},{threshold:.3});sio.observe(document.querySelector('.sgrid'));
 const half=Math.ceil(PRINTS.length/2);
 const card=(p,i,dup)=>`<button type="button" data-i="${i}" ${dup?'tabindex="-1" aria-hidden="true"':`aria-label="Ampliar print ${i+1}"`} style="aspect-ratio:${p[1]}"><img src="${MEDIA}${p[0]}.webp" alt="${dup?'':'Print de feedback de aluno '+(i+1)}" loading="lazy"></button>`;
 [[$('row1'),0,half],[$('row2'),half,PRINTS.length]].forEach(([row,a,b])=>{const items=PRINTS.slice(a,b).map((p,k)=>[p,a+k]);row.innerHTML=items.map(([p,i])=>card(p,i,0)).join('')+items.map(([p,i])=>card(p,i,1)).join('');row.style.setProperty('--t',(items.length*6)+'s')});
@@ -700,7 +761,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mark=(sel,cls='',step=.08)=>document.querySelectorAll(sel).forEach((el,i)=>{el.classList.add('rv');if(cls)el.classList.add(cls);el.style.setProperty('--d',(i%6*step)+'s')});
 mark('.band:not(.hero) h2:not(.sxt)');mark('.band .tag:not(.hero .tag)');mark('.band .lead');
 mark('.truth','l',.1);mark('.mod','',.07);mark('.bx','z',.1);mark('.who>div','',.12);mark('.sec-t');mark('.sec-s');mark('.car','',.1);
-mark('.sxi','l');mark('.guar','z');mark('.faq details','',.06);mark('.agents div','',.1);mark('.cats div','',.05);mark('.thumbs figure','z',.05);
+mark('.sxi','l');mark('.guar','z');mark('.faq details','',.06);mark('.agents div','',.1);mark('.cats div','',.05);mark('.sf','l',.08);mark('.bw','z');mark('.sstats div','',.08);mark('.cb','',.12);mark('.thumbs figure','z',.05);
 document.querySelectorAll('.cm').forEach((c,i)=>c.style.setProperty('--d',(i*.12)+'s'));
 document.querySelectorAll('.trail span').forEach((c,i)=>c.style.setProperty('--d',(i*.07)+'s'));
 document.querySelectorAll('.stack li').forEach((c,i)=>c.style.setProperty('--d',(i*.12)+'s'));
